@@ -1,4 +1,4 @@
-# live_photo_detector
+# live_photo_detector - We gotta work on it
 
 A Flutter package to detect livelyness of a face. This package is extension of m7_livelyness_detection. This package was no longer maintained so I have updated the package.
 
